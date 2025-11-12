@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenZ Tech - Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <img src="logo.png" alt="Logo" class="logo" onclick="goHome()">
+
+        <!-- Desktop Menu -->
+        <ul class="nav-links">
+            <li><a href="#" class="nav-item active">HOME</a></li>
+            <li><a href="#" class="nav-item">COLLECTION</a></li>
+            <li><a href="#" class="nav-item">ABOUT</a></li>
+            <li><a href="#" class="nav-item">CONTACT</a></li>
+        </ul>
+
+        <!-- Right Icons -->
+        <div class="nav-actions">
+            <img src="search_bar.png" alt="Search" class="icon" onclick="openSearch()">
+
+            <div class="profile-menu">
+                <img src="profile_icon.png" alt="Profile" class="icon" id="profileIcon">
+                <div class="dropdown">
+                    <p onclick="viewProfile()">My Profile</p>
+                    <p onclick="viewOrders()">Orders</p>
+                    <p onclick="logout()">Logout</p>
+                </div>
+            </div>
+
+            <div class="cart">
+                <img src="cart.png" alt="Cart" class="icon">
+                <p class="cart-count" id="cartCount">2</p>
+            </div>
+
+            <img src="menu.png" alt="Menu" class="menu-icon" onclick="toggleSidebar()">
+        </div>
+    </header>
+
+    <!-- Sidebar for small screens -->
+    <div class="sidebar" id="sidebar">
+        <div class="close-btn" onclick="toggleSidebar()">✕</div>
+        <a href="#">Home</a>
+        <a href="#">Collection</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Product Section -->
+    <div class="product-section">
+        <div class="product-container">
+            <!-- Product Images -->
+            <div class="product-images">
+                <!-- Thumbnails -->
+                <div class="thumbnails">
+                    <img src="p_img3_4.png" alt="Thumbnail" onclick="setImage(this)">
+                    <img src="p_img3_2.png" alt="Thumbnail" onclick="setImage(this)">
+                    <img src="p_img3_3.png" alt="Thumbnail" onclick="setImage(this)">
+                </div>
+
+                <!-- Main Image -->
+                <div class="main-image">
+                    <img id="selectedImage" src="p_img3_4.png" alt="Selected Product">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <h1 class="product-name">Rechargeable Slim Mouse</h1>
+                <div class="rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star inactive">★</span>
+                    <p>(134)</p>
+                </div>
+                <p class="price">$29/-</p>
+                <p class="description">
+                    Ultra-slim rechargeable wireless mouse with long battery life.
+                </p>
+
+                <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+
+                <hr class="divider">
+
+                <div class="product-details">
+                    <ul>
+                        <li>100% Original Product</li>
+                        <br>
+                        <li>Cash On Delivery available</li>
+                        <br>
+                        <li>Easy return & exchange within 7 days</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Description & Reviews -->
+        <div class="desc-review">
+            <div class="tabs">
+                <button class="tab active" onclick="showTab('desc')">Description</button>
+                <button class="tab" onclick="showTab('reviews')">Reviews (122)</button>
+            </div>
+
+            <div id="desc" class="tab-content">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat sapiente cumque itaque praesentium
+                    ut sunt incidunt quas cupiditate odio ea sequi dolorum neque assumenda sint aspernatur modi sed
+                    explicabo fugit, nostrum laborum possimus eligendi. Minus velit, hic fugiat ad laborum in molestiae
+                    excepturi reiciendis pariatur animi.</p>
+            </div>
+
+            <div id="reviews" class="tab-content hidden">
+                <p>Great quality and fast delivery!</p>
+                <p>Fabric feels nice and fits perfectly.</p>
+                <p>Will buy again!</p>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="related-products">
+            <div class="title-section">
+                <h2 class="related-title"><span class="related-title-one">RELATED</span> PRODUCTS</h2>
+                <p class="line"></p>
+            </div>
+            <div class="product-grid">
+                <div class="related-item">
+                    <div class="image-box">
+                        <img src="p_img3_9.png" alt="Related Product">
+                    </div>
+                    <p class="related-name">Silent Click Bluetooth Mouse</p>
+                    <p class="related-price">$25/-</p>
+                </div>
+
+                <div class="related-item">
+                    <div class="image-box">
+                        <img src="p_img3_11.png" alt="Related Product">
+                    </div>
+                    <p class="related-name">Gaming RGB Mouse</p>
+                    <p class="related-price">$39/-</p>
+                </div>
+
+                <div class="related-item">
+                    <div class="image-box">
+                        <img src="p_img3_6.png" alt="Related Product">
+                    </div>
+                    <p class="related-name">Portable Foldable Mouse</p>
+                    <p class="related-price">$45/-</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <hr class="divider">
+
+        <div class="footer-content">
+            <!-- Logo and description -->
+            <div class="footer-section">
+                <img src="logo.png" alt="Logo" class="footer-logo" onclick="goHome()">
+                <p class="footer-desc">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis et quasi
+                    quibusdam tenetur temporibus, impedit quaerat autem fugiat optio dolore
+                    aspernatur ut veniam accusantium.
+                </p>
+            </div>
+
+            <!-- Company Links -->
+            <div class="footer-second">
+                <div class="footer-section">
+                    <h3>COMPANY</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Delivery</a></li>
+                        <li><a href="privacy.html">Privacy & Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+
+                <div class="footer-section">
+                    <h3>GET IN TOUCH</h3>
+                    <ul>
+                        <li><a href="https://wa.me/923131647722?text=Hello%20I%20want%20more%20info%20about%20product."
+                                target="_blank">
+                                +92-313-1647722
+                            </a></li>
+                        <li><a href="mailto:khubaibashraf09@gmail.com" target="_blank">
+                                khubaibashraf09@gmail.com
+                            </a></li>
+                        <li><a href="https://www.linkedin.com/in/khubaib-ashraf-049760331/" target="_blank">
+                                LinkedIn
+                            </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer-bottom">© Copyright 2025 @ genztech.dev - All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
